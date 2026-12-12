@@ -23,7 +23,7 @@ All instances were originally proposed by:
 
 ### 2. `detailed_results/`
 
-This folder contains detailed computational results and is composed of 11 subfolders.
+This folder contains detailed computational results and is composed of 12 subfolders.
 
 #### 2.1 `CLSP/
 
@@ -57,19 +57,23 @@ Contains the results obtained by running the MILP formulation with a time limit 
 
 Contains the results obtained by running the MILP formulation with a time limit of **600 seconds**.
 
-#### 2.9 `MIP_600_Cuts_Disabled/`
+#### 2.8 `MIP_600_Cuts_Disabled/`
 
 Contains the results obtained by running the MILP formulation with a time limit of **600 seconds** with Gurobi Cuts Disabled.
 
-#### 2.10 `Root_Node_Cuts_Disabled/`
+#### 2.10 `MIP_3600/`
+
+Contains the results obtained by running the MILP  for the best formulations with a time limit of **3600 seconds**.
+
+#### 2.11 `Root_Node_Cuts_Disabled/`
 
 Contains the results obtained by running the MILP formulation with a Root Node as a limit solution with Gurobi Cuts Disabled.
 
-#### 2.11 `Root_Node_Cuts_Enabled/`
+#### 2.12 `Root_Node_Cuts_Enabled/`
 
 Contains the results obtained by running the MILP formulation with a Root Node as a limit solution with Gurobi Cuts Enabled.
 
-Subfolders 2.2 through 2.11 are subdivided into 3 subfolders: `Facility_Location_Reformulation/` , `Shortest_Path_Reformulation/` and `Standard_Formulation/`.
+Subfolders 2.2 through 2.12 are subdivided into 3 subfolders: `Facility_Location_Reformulation/` , `Shortest_Path_Reformulation/` and `Standard_Formulation/`.
 
 
 
